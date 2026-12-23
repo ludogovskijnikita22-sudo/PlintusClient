@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "plintusclient",
+  "version": "${version}",
+  "name": "PlintusClient",
+  "description": "A visual HUD and ClickGUI client for Minecraft 1.16.5.",
+  "authors": ["PlintusClient"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.plintusclient.PlintusClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.12.12",
+    "minecraft": "1.16.5",
+    "fabric": "*"
+  }
+}
